@@ -9,6 +9,7 @@ You should install `Node.js`, `npm`, `git`, `MySQL`, `pm2`,
 > `rm -rf fakePage`
 
 ### 2. run `npm install`
+> `npm install pm2 -G` too!!
 
 ### 3. make MySQL USER and Make/Update `lib/secret.js`(from `lib/secret.template`)
 > <p>`cp lib/secret.template lib/secret.js`</p>
