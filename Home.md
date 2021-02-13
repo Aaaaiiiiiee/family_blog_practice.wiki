@@ -20,5 +20,8 @@ You should install `Node.js`, `npm`, `git`, `MySQL`, `pm2`,
 
 ### 5. run `node makeDatabase.js`
 
+### 6. change code in `main.js`
+> port = 30
+
 ### 6. RUN `pm2 start main.js --watch --ignore-watch="public/* sessions/* .git/*"  --no-daemon`
 > you can add ignore directory on options.
