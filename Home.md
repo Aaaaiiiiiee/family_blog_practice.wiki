@@ -25,5 +25,8 @@ You should install `Node.js`, `npm`, `git`, `MySQL`, `pm2`,
 > <p>change code in `main.js` `port = 80`</p>
 > <p>make sure you open DB ports</p>
 
-### 6. RUN `pm2 start main.js --watch --ignore-watch="public/* sessions/* .git/*"  --no-daemon`
+### 7. Make key about https server
+> [docs](https://nodejs.org/en/knowledge/HTTP/servers/how-to-create-a-HTTPS-server/)
+
+### 8. RUN `pm2 start main.js --watch --ignore-watch="public/* sessions/* .git/*"  --no-daemon`
 > you can add ignore directory on options.
